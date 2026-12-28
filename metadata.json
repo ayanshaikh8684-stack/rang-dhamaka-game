@@ -1,0 +1,6 @@
+{
+  "name": "रंग धमाका",
+  "description": "एक रंगीन और मज़ेदार 8x8 ब्लॉक पज़ल गेम — पूरी तरह ऑफ़लाइन, बिना विज्ञापन।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

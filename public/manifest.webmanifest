@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "रंग धमाका",
+  "short_name": "रंग धमाका",
+  "description": "रंग धमाका — एक रंगीन और मज़ेदार 8x8 ब्लॉक पज़ल गेम, पूरी तरह ऑफ़लाइन और बिना विज्ञापन।",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d162e",
+  "theme_color": "#142142",
+  "lang": "hi",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
